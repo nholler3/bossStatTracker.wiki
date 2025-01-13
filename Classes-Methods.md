@@ -20,3 +20,9 @@ https://docs.tmodloader.net/docs/stable/class_mod_player.html
 * npc.active: A boolean property that indicates if an NPC is currently active in the world.
 * npc.boss: A boolean property that identifies whether the NPC is a boss.
 * These are well-documented in the tModLoader NPC section
+
+#Player
+
+Data that has to do with the individual player 
+
+https://docs.tmodloader.net/docs/stable/class_player.html

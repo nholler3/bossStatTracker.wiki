@@ -11,6 +11,8 @@ https://docs.tmodloader.net/docs/stable/class_damage_class.html#ab1146bc8248cf19
 PreUpdate: This method runs before the player is updated, making it ideal for tracking NPC or game state before in-game changes occur.
 These hooks are detailed in the ModPlayer documentation and the basic tModLoader modding guide.
 
+https://docs.tmodloader.net/docs/stable/class_mod_player.html
+
 # NPC Properties and Methods
 
 Main.npc: This array holds all the NPCs in the game.

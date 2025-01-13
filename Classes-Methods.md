@@ -4,6 +4,8 @@ The tModLoader API provides details about the classes and methods available for 
 Mod: The base class for creating a mod. It's generally used for defining global behaviors, content, and hooks.
 ModPlayer: A class for handling per-player state and logic, with hooks like PreUpdate.
 
+https://docs.tmodloader.net/docs/stable/class_damage_class.html#ab1146bc8248cf1960ed4d53e96c4912f
+
 # Lifecycle Hooks in ModPlayer
 
 PreUpdate: This method runs before the player is updated, making it ideal for tracking NPC or game state before in-game changes occur.

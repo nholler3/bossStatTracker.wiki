@@ -1,21 +1,22 @@
 # tModLoader API Documentation
 The tModLoader API provides details about the classes and methods available for modding. Key references:
 
-Mod: The base class for creating a mod. It's generally used for defining global behaviors, content, and hooks.
-ModPlayer: A class for handling per-player state and logic, with hooks like PreUpdate.
+* Mod: The base class for creating a mod. It's generally used for defining global behaviors, content, and hooks.
+* ModPlayer: A class for handling per-player state and logic, with hooks like PreUpdate.
 
 https://docs.tmodloader.net/docs/stable/class_damage_class.html#ab1146bc8248cf1960ed4d53e96c4912f
 
-# Lifecycle Hooks in ModPlayer
+##  Lifecycle Hooks in ModPlayer
 
-PreUpdate: This method runs before the player is updated, making it ideal for tracking NPC or game state before in-game changes occur.
+* PreUpdate: This method runs before the player is updated, making it ideal for tracking NPC or game state before in-game changes occur.
+
 These hooks are detailed in the ModPlayer documentation and the basic tModLoader modding guide.
 
 https://docs.tmodloader.net/docs/stable/class_mod_player.html
 
-# NPC Properties and Methods
+## NPC Properties and Methods
 
-Main.npc: This array holds all the NPCs in the game.
-npc.active: A boolean property that indicates if an NPC is currently active in the world.
-npc.boss: A boolean property that identifies whether the NPC is a boss.
-These are well-documented in the tModLoader NPC section
+* Main.npc: This array holds all the NPCs in the game.
+* npc.active: A boolean property that indicates if an NPC is currently active in the world.
+* npc.boss: A boolean property that identifies whether the NPC is a boss.
+* These are well-documented in the tModLoader NPC section

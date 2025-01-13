@@ -21,7 +21,7 @@ https://docs.tmodloader.net/docs/stable/class_mod_player.html
 * npc.boss: A boolean property that identifies whether the NPC is a boss.
 * These are well-documented in the tModLoader NPC section
 
-#Player
+# Player
 
 Data that has to do with the individual player 
 

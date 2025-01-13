@@ -6,9 +6,11 @@ The tModLoader API provides details about the classes and methods available for 
 
 https://docs.tmodloader.net/docs/stable/class_damage_class.html#ab1146bc8248cf1960ed4d53e96c4912f
 
-##  Lifecycle Hooks in ModPlayer
+## ModPlayer
 
 * PreUpdate: This method runs before the player is updated, making it ideal for tracking NPC or game state before in-game changes occur.
+*Postupdate
+*OnHitNPC
 
 These hooks are detailed in the ModPlayer documentation and the basic tModLoader modding guide.
 

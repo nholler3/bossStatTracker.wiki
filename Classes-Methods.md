@@ -1,3 +1,5 @@
+https://github.com/tModLoader/tModLoader/wiki/Basic-tModLoader-Modding-Guide
+
 # tModLoader API Documentation
 The tModLoader API provides details about the classes and methods available for modding. Key references:
 
